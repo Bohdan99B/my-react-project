@@ -10,7 +10,7 @@ import type { Votes, VoteType } from '../../types/votes';
 const initialVotes: Votes = { good: 0, neutral: 0, bad: 0 };
 
 
-export default function App(): JSX.Element {
+export default function App(){
 const [votes, setVotes] = useState<Votes>(initialVotes);
 
 
